@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>진법셈 — 2·8·10·16진수, 비트 연산, 문자 코드</title>
+  <meta name="description" content="수를 2진수부터 36진수까지 바꾸고, 8·16·32·64비트 2의 보수와 비트 연산을 보여 주며, 글자의 유니코드와 UTF-8 바이트를 알려 주는 앱. 로그인·광고·인터넷 없이.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">진법셈</a>
+    <nav><a href="#features">기능</a><a href="privacy.html">개인정보처리방침</a></nav>
+  </div></header>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>2·8·10·16진수<br>비트 연산, 문자 코드</h1>
+        <p>255를 넣으면 1111 1111, 377, FF로 바로 바꿔 줘요. 8비트 2의 보수를 비트 칸으로 보여 주고, AND·OR·XOR를 줄 맞춰 셈하고, 글자의 유니코드와 UTF-8 바이트도 알려 줘요.</p>
+        <a class="get" href="https://play.google.com/store/apps/details?id=com.ilhoon.jinbeop">Google Play에서 받기</a>
+      </div>
+      <div class="shots"><img src="assets/shot-1.png" alt="10진수 255를 2진수 1111 1111, 8진수 377, 16진수 FF로 바꾼 화면"><img src="assets/shot-2.png" alt="8비트 정수의 비트 칸과 부호 있는 값 -1"><img src="assets/shot-3.png" alt="11001010 AND 01101100 = 1001000"></div>
+    </section>
+    <section id="features" class="features">
+      <div class="card"><h3><span class="dot"></span>진법 바꾸기</h3><p>2·8·10·16진수와 원하는 진법(2~36)으로 한 번에. 0x, 0b 접두어와 띄어쓰기, 밑줄도 읽어요. 눌러서 복사해요.</p></div>
+      <div class="card"><h3><span class="dot"></span>비트로 보기</h3><p>8·16·32·64비트로 2의 보수, 부호 없는 값과 부호 있는 값, 1인 비트 수를 보여 줘요. 비트 칸을 눌러 0과 1을 바꿔요.</p></div>
+      <div class="card"><h3><span class="dot"></span>비트 연산</h3><p>AND, OR, XOR, NOT, &lt;&lt;, &gt;&gt;를 2진수로 줄 맞춰 보여 주고 결과를 10·16·2진수로 알려 줘요.</p></div>
+      <div class="card"><h3><span class="dot"></span>문자 코드</h3><p>글자마다 U+ 코드, UTF-8 바이트, UTF-16, 한글이면 초성·중성·종성까지. 이모지도 돼요.</p></div>
+      <div class="card"><h3><span class="dot"></span>코드로 글자 찾기</h3><p>U+AC00, 0xAC00, 44032 어느 꼴로 넣어도 그 글자를 보여 줘요.</p></div>
+      <div class="card"><h3><span class="dot"></span>아주 큰 수도</h3><p>자릿수 제한 없이 정확하게 셈해요. 넣은 값은 이 휴대폰에만 남아요.</p></div>
+    </section>
+    <section class="note">
+      <h2>이렇게 셈해요</h2>
+      <p>음수는 고른 비트 수의 2의 보수로 나타내요. 시프트의 칸 수는 10진수로 0부터 256까지 넣어요. 로그인·광고·분석 도구가 없고 인터넷 권한도 없어요.</p>
+    </section>
+  </div>
+  <footer><div class="wrap">
+    진법셈 · 문의 <a href="mailto:twbtwb0606@gmail.com">twbtwb0606@gmail.com</a> · <a href="privacy.html">개인정보처리방침</a>
+  </div></footer>
+</body>
+</html>
